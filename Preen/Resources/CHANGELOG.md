@@ -1,3 +1,8 @@
+## 1.2.1 (29 December 2026)
+
+### Fixed
+- From the next update onwards, you won’t see the same release notes twice.
+
 ## 1.2 (16 November 2026)
 
 ### Improved

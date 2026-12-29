@@ -1,13 +1,13 @@
 {
-  "originHash" : "2abac00d7c156886da51273c3b2b40190f57d46e9a850a22d2dceaf8772d8174",
+  "originHash" : "12b35ea35f364db6da0d6f034da7ba08d45a8d8d3a9c716413a8161ca2c40d81",
   "pins" : [
     {
       "identity" : "samkit",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/samunderwooduk/samkit",
       "state" : {
-        "revision" : "5a3ef2cbf55cf9bd024355e005b7135495fe7264",
-        "version" : "0.14.2"
+        "revision" : "499ad9ebbf1ad7da7a99b3526402f5da138f1382",
+        "version" : "0.14.3"
       }
     },
     {
